@@ -1,2 +1,2 @@
-# Welcome to the Landscapes-Reimagined wiki!
+# Welcome to the Landscapes Reimagined wiki!
 ## Coming soon!
